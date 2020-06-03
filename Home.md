@@ -219,7 +219,7 @@ Rate Limits are rate limits that are only applied given certain conditions. Curr
 
 #### Intended Usage
 
-Its original usage was to help prevent credential stuffing attacks. Since the rate limit is only applied on specific routes, it allows you to place more strict rate limits than the global rate limit without blocking legitimate user traffic.
+Since the global rate limit has to be fairly conservative, standard rate limits allow Guardian to enforce strict limits based off conditions of the request. 
 
 
 How to Configure
@@ -276,12 +276,9 @@ In the context of a Guardian, a jail is composed of a Limit and a BanDuration.
 
 #### Intended Usage
 
-While we can use Global Rate Limits and Route Rate Limits to help defend credential stuffing attacks, it’s still possible for attackers to hover just wait for the rate limit to reset and go again.
+While we can use Global Rate Limits and Route Rate Limits to help defend against possible abuse of upstream services, it’s still possible for an adversary to hover just below the rate limits for long periods of time which may be unacceptable in certain cases.
 
-Previously, we could only prevent this by manually adding users to the aforementioned blacklist.
-
-With Jails, we can have a powerful tool for automatically banning malicious IPs from using any of our services for an extended period of time. 
-
+With Jails, we can have a powerful tool for automatically banning IPs from using any upstream services for an extended period of time. 
 
 #### How to Configure
 Generally, apply a YAML configuration file with the following format (see [Configuration files](#configuration-files)):
