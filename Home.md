@@ -158,7 +158,7 @@ globalSettingsSpec:
 
 Example:
 
-```
+```yaml
 version: "v0"
 kind: GlobalSettings
 name: GlobalSettings
