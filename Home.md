@@ -110,7 +110,7 @@ version: "v0"
 kind: GlobalRateLimit
 name: <name>
 description: <description>
-spec:
+globalRateLimitSpec:
   limit:
     count: <limit_count>
     duration: <limit_duration>
@@ -124,7 +124,7 @@ version: "v0"
 kind: GlobalRateLimit
 name: GlobalRateLimit
 description: GlobalRateLimit
-spec:
+globalRateLimitSpec:
   limit:
     count: 5
     duration: 1m
@@ -152,7 +152,7 @@ version: "v0"
 kind: GlobalSettings
 name: <name>
 description: <description>
-spec:
+globalSettingsSpec:
   reportOnly: <true|false>
 ```
 
@@ -163,7 +163,7 @@ version: "v0"
 kind: GlobalSettings
 name: GlobalSettings
 description: GlobalSettings
-spec:
+globalSettingsSpec:
   reportOnly: false
 ```
 
@@ -230,7 +230,7 @@ version: "v0"
 kind: RateLimit
 name: <name>
 description: <description>
-spec:
+rateLimitSpec:
   limit:
     count: <limit_count>
     duration: <limit_duration>
@@ -246,7 +246,7 @@ version: "v0"
 kind: RateLimit
 name: "/foo/bar"
 description: "/foo/bar"
-spec:
+rateLimitSpec:
   limit:
     count: 10
     duration: 1m
@@ -288,7 +288,7 @@ version: "v0"
 kind: Jail
 name: <name>
 description: <description>
-spec:
+jailSpec:
   limit:
     count: <limit_count>
     duration: <limit_duration>
@@ -305,7 +305,7 @@ version: "v0"
 kind: Jail
 name: "/foo/bar"
 description: "/foo/bar"
-spec:
+jailSpec:
   limit:
     count: 10
     duration: 10s
