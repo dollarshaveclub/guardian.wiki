@@ -103,7 +103,7 @@ Due to the nature of this feature processing all requests, it is important to se
 
 #### How to Configure
 
-Generally, apply a YAML configuration file with the following format (see Configuration files):
+Generally, apply a YAML configuration file with the following format (see [Configuration files](#configuration-files)):
 
 ```yaml
 version: "v0"
