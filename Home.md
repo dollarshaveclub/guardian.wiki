@@ -36,7 +36,7 @@ Note that a longer duration implies that a client IP can be blocked for a longer
 
 #### Summary
 
-Guardian is configured using YAML configuration files to customize its behavior. These fields in these files specify metadata and a specification for each configuration.
+Guardian is configured using YAML configuration files to customize its behavior. These fields in these files specify metadata and a specification for each configuration. If you are upgrading from a previous version of Guardian configured using command-line arguments, see [Updating Guardian to use YAML configuration files](https://github.com/dollarshaveclub/guardian/wiki/Updating-Guardian-to-use-YAML-configuration-files).
 
 
 #### Intended Usage
