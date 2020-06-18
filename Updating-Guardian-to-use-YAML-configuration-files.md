@@ -189,6 +189,10 @@ jailSpec:
   banDuration: <ban_durationN>
 ```
 
+## Update Guardian
+
+After the configuration files are created, the Guardian instance can be updated to the version using the new configuration format. If multiple instances are present, e.g. in a blue-green deployment, the remaining `guardian-cli` commands should be applied to the updated Guardian instance.
+
 ## Apply configuration files
 
 ```
@@ -197,6 +201,8 @@ guardian-cli --redis-address=<address> apply globalsettings.yml
 guardian-cli --redis-address=<address> apply ratelimit.yml
 guardian-cli --redis-address=<address> apply jail.yml
 ```
+
+Once the new configuration files are applied, test that the instance is performing as expected before scaling up.
 
 ## (Optional) Remove deprecated keys from Redis
 
