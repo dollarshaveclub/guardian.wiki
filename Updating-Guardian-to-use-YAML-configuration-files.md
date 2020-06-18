@@ -1,6 +1,3 @@
-Migrating Guardian to use YAML configuration files
-==================================================
-
 Guardian originally used a combination of command-line and file-based configuration. Guardian configurations are now completely file-based, and if you are upgrading from a previous version of Guardian, you will need to reconfigure Guardian before deployment for each kind of resource.
 
 ## Create configuration files from existing configuration
