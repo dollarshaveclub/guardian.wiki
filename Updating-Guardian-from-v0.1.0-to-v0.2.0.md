@@ -1,3 +1,5 @@
+We are in the process of defining a stable API for Guardian. During this transition process, we have modified how both `guardian` and `guardian-cli` interact with Redis. 
+
 Guardian originally used a combination of command-line and file-based configuration. Guardian configurations are now completely file-based, and if you are upgrading from a previous version of Guardian, you will need to reconfigure Guardian before deployment for each kind of resource.
 
 ## Create configuration files from existing configuration
