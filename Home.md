@@ -92,13 +92,13 @@ Example:
 
 #### Summary
 
-The global rate limit applies a rate limit for all requests from a given client IP address.
+The global rate limit is the default rate limit that applies to all requests that are not captured by other configured rate limiters. 
 
 #### Intended Usage
 
-Since the global rate limit keeps counts across all requests from each unique client IP address, it is intended to be the default rate limiting enforcement preventing excessive use of any upstream service.
+It is intended to be the default rate limiting enforcement preventing excessive use of any upstream service.
 
-Due to the nature of this feature processing all requests, it is important to set a conservative value for this rate limit. Otherwise, you risk rate limiting legitimate client traffic.
+Due to the nature of this feature processing all requests not matched by other rate limiters, it is important to set a conservative value for this rate limit. Otherwise, you risk rate limiting legitimate client traffic.
 
 
 #### How to Configure
